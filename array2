@@ -1,0 +1,7 @@
+int smallestPositive(const vector<int>& a){
+    int mn = INT_MAX;
+    for(int x : a){
+        if(x > 0) mn = min(mn, x);
+    }
+    return (mn == INT_MAX ? -1 : mn); // Əgər müsbət yoxdursa -1
+}
